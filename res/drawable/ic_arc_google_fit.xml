@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="48.0dip"
+    android:width="48.0dip"
+    android:viewportWidth="48.0"
+    android:viewportHeight="48.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:pathData="m8.2314,24.9576l1.9648,1.9648,4.2432-4.2267-1.9482-1.9648-.8916-.8916c-.71-.71-1.0897-1.6345-1.0897-2.6417,0-.8751.2972-1.6676.809-2.295.6934-.8751,1.7501-1.4364,2.9389-1.4364,1.0071,0,1.9317.3963,2.6582,1.1062l.8751.842,1.9648,1.9813,4.2597-4.2267-1.9813-1.9648-.8916-.8585c-1.7666-1.7666-4.1937-2.8563-6.8849-2.8563-5.399,0-9.7577,4.3588-9.7577,9.7247,0,1.3374.2642,2.6087.7595,3.7809.4953,1.1722,1.2053,2.2124,2.0968,3.0875l.8751.8751"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M17.956,27.665 L24.015,21.639 L19.756,17.396 L14.439,22.696 L14.439,22.696 L10.196,26.922 L12.475,29.217 L14.439,31.166 L16.487,29.118"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M28.242,36.482 L37.818,26.922 L33.559,22.696 L23.999,32.239 L18.683,26.939 L14.439,31.166 L19.756,36.482 L19.739,36.498 L23.999,40.511 L23.999,40.511 L23.999,40.511 L28.259,36.482 L28.259,36.482 L28.242,36.482 Z"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="m40.6416,24.0826c1.9813-1.9813,3.1205-5.0192,2.8068-8.0902-.4623-4.656-4.3258-8.1562-9.0148-8.4699-2.9554-.1981-5.6631.9081-7.5783,2.8233l-7.0995,7.05,4.2432,4.2432,7.0995-7.0665c.8585-.842,2.0473-1.2383,3.2691-1.0402,1.585.2477,2.8728,1.552,3.0875,3.137.1651,1.1888-.2311,2.3445-1.0732,3.1865l-2.8233,2.8398,4.2597,4.2267,2.8233-2.8398h0Z"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

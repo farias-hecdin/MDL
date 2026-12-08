@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="48.0dip"
+    android:width="48.0dip"
+    android:viewportWidth="48.0"
+    android:viewportHeight="48.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:pathData="M38.5357,42.2722H9.4643A3.9642,3.9642,0,0,1,5.5,38.3079V24.2127a3.9628,3.9628,0,0,1,1.1627-2.8046l14.5357-14.52a3.9629,3.9629,0,0,1,5.6032,0l14.5357,14.52A3.9628,3.9628,0,0,1,42.5,24.2127V38.3079A3.9642,3.9642,0,0,1,38.5357,42.2722ZM13.4286,34.3437H34.5714V25.8559L24,15.2956l-10.5714,10.56Z"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M29.587,9.67 L5.5,33.794"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M13.429,34.344 L13.429,42.272"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M34.571,34.344 L34.571,42.272"
+        android:strokeColor="#ffffffff"
+        android:strokeWidth="2.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
